@@ -1,4 +1,4 @@
-## Welcome to the ssa-project wiki!
+# Welcome to the ssa-project wiki!
 
 This project contains multiple subprojects:
 
