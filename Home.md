@@ -7,7 +7,7 @@ App is a IPhone-Appllication written in Swift with XCode.
 It serves as control and monitoring panel. It is especially 
 developed to be used by people with visual disabilities or blindness.
 
-[[Expand]](https://github.com/tortik92/ssa-project/wiki/app)
+[[Expand](https://github.com/tortik92/ssa-project/wiki/app)]
 
 * ### pads
 Pads are the heart of this project. They are soft sport pads and are equiped
