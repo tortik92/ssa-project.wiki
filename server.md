@@ -1,8 +1,34 @@
 # server
 
-Some Information about Server
+## Idea
 
+Server serves as a dataholder for the app, website and parser. It contains the 
+information about each game and its Game-Sequential-Code. It awaits GET-Requests 
+and sends JSON-Information back.
 
+First core idea of the server is a possibility of version control and addition of new games
+to the project. You do not need to reprogramm MCUs to get new games on your device or
+edit bugs. As long as you have internet, you are always up-to-date.
+
+Second core idea is a possbility of adding and changing new games without need to program.
+You just need to create a Game-Sequential-Code and upload it to the server. It is possible
+to use own server instead of this one.
+
+***
+
+## Logic
+
+Server consists of two parts:
+* Game Description and Information:
+This Data is valuable for Control Panels like IPhone-App and Website as they need 
+to provide information about available games and possible preferences for this game 
+to start. 
+
+* Game-Sequential-Code holder:
+Games are uploaded to the server and a retrieved from it. You do not need to store
+them locally, which is memory-efficent.
+
+***
 
 ## Usage
 
