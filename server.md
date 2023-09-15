@@ -35,7 +35,7 @@ Domain: https://www.cakelab.co.nl/
 
 * Method: GET
 * Path: ssa-server  
-* QS: uid=_uid_
+* QS: uid= _uid_
 * Content-Type: application/json; charset=utf-8
 * Response-Body:
   * Same as without QS but with one item in array of games
