@@ -1,5 +1,3 @@
-# server
-
 ## Idea
 
 Server serves as a dataholder for the app, website and parser. It contains the 
