@@ -1,7 +1,7 @@
 This project contains multiple subprojects:
 
 * ### iOS-App
-App is a IPhone-Appllication written in Swift with XCode.
+iOS-App is a IPhone-Appllication written in Swift with XCode.
 It serves as control and monitoring panel. It is especially 
 developed to be used by people with visual disabilities or blindness.
 
