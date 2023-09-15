@@ -38,4 +38,4 @@ Domain: https://www.cakelab.co.nl/
 * QS: uid=<uid>
 * Content-Type: application/json; charset=utf-8
 * Response-Body:
-* * Same as without QS but with one item in array of games
+  * Same as without QS but with one item in array of games
