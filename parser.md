@@ -38,3 +38,16 @@ Reads from the file from the path provided by the function parameter, if it find
 **Return value**
 
 A reference to a string array of the input data, excluding the first line (the file signature).
+
+### `bool validateFileSignature(unsigned short fileSignature[3])`
+**Description**
+
+checks the first three bytes, they should be 72, 65 and 74 (HAJ in ASCII) when decoded to ushorts
+
+**Parameters**
+
+`unsigned short fileSignature[3]`: an array of three elements, containing the file signature
+
+**Return value**
+
+returns a boolean value corresponding to the correctness of the file signature
