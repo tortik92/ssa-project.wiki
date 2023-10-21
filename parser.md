@@ -22,7 +22,7 @@ none
 
 **Return value**
 
-the file path
+the file path as a string
 
 ### `std::string* readFile(std::string filePath)`
 **Description**
