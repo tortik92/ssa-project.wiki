@@ -6,7 +6,7 @@ The parser interprets the given input to execute code on the mats. It gets the i
 ## Logic
 The parser consists of two parts:
 * The tokenizer is like an encyclopedia, that only searches for keywords.
-* The just-in-time compiler checks the code and runs it in C++.
+* The interpreter checks the code and runs it in C++.
 
 ***
 
