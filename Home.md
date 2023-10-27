@@ -1,7 +1,7 @@
-This project contains multiple subprojects:
+This project contains multiple sub-projects:
 
 * ### iOS-App
-iOS-App is a IPhone-Appllication written in Swift with XCode.
+iOS-App is a iPhone-Application written in Swift with XCode.
 It serves as control and monitoring panel. It is especially 
 developed to be used by people with visual disabilities or blindness.
 
@@ -16,13 +16,13 @@ and can signal to player (sound and bright light) to locate it.
 
 * ### Parser
 Parser is part of the internal software. It is used to read and 
-interprent the Game-Sequential-Code. It communicates with pads 
+interpret the Game-Sequential-Code. It communicates with pads 
 in order to track players and help them.
 
 [More...](https://github.com/tortik92/ssa-project/wiki/parser)
 
 * ### Server
-Server serves as a dataholder for the app, website and parser.
+Server serves as a data holder for the app, website and parser.
 It contains the information about each game and its Game-Sequential-Code.
 It awaits GET-Requests and sends JSON-Information back.
 
