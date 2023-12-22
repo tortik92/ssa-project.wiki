@@ -1,0 +1,92 @@
+## Idea
+The parser interprets the given input to execute code on the mats. It gets the input from the server (the data holder) and loads it.
+
+***
+
+## Logic
+The parser consists of two parts:
+* The tokenizer is like an encyclopedia, that only searches for keywords.
+* The interpreter checks the code and runs it in C++.
+
+***
+
+## Implementation
+### InputStream
+#### `std::string InputStream::getFileLocation()`
+**Description**
+
+Asks for a file path via the CLI
+
+**Parameters**
+
+none
+
+**Return value**
+
+the file path as a string
+
+#### `std::string* InputStream::readFile(std::string filePath)`
+**Description**
+
+Reads from the file from the path provided by the function parameter, if it finds the file, it checks for following input:
+* If the file signature (the first three bytes) is not 72, 65 and 74 (as unsigned integers), it throws an invalid file signature error.
+* If the file signature is correct, it returns an array of strings, excluding the file signature.
+
+**Parameters**
+
+`std::string filePath`: the file path
+
+**Return value**
+
+A reference to a string array of the input data, excluding the first line (the file signature).
+
+#### `bool InputStream::validateFileSignature(unsigned short fileSignature[3])`
+**Description**
+
+checks the first three bytes, they should be 72, 65 and 74 (HAJ in ASCII) when decoded to ushorts
+
+**Parameters**
+
+`unsigned short fileSignature[3]`: an array of three elements, containing the file signature
+
+**Return value**
+
+returns a boolean value corresponding to the correctness of the file signature
+
+### Parser
+**Description**
+The interpret function within the Parser class analyzes and executes a sequence of instructions provided as an array of strings (code). It parses specific keywords and executes corresponding actions or controls the program flow based on the input.
+
+**Parameters**
+
+`size_t len`: The length of the code array.
+
+`std::string* code`: A pointer to an array of strings representing the program instructions.
+
+**Return value**
+This function does not return a value but carries out program interpretation and execution.
+
+The code provided performs the following tasks:
+
+    Iterates through the input lines of code.
+    Tokenizes each line to identify instructions and parameters.
+    Recognizes keywords like `if`, `goto`, `reset` and various function calls to manage a set of `Pad` objects.
+
+The functionality breakdown:
+
+    Handles conditional statements (if) to determine program flow based on specific conditions.
+    Processes statements related to controlling program execution (goto, reset).
+    Executes functions associated with managing Pad objects like speaking (say), playing music (play_music), triggering alarms (alarm), waiting (wait, wait_until_pads_occupied), and deactivating pads (deactivate).
+
+The interpret function is supported by auxiliary methods:
+
+    `tokenize`: Splits a line of code into tokens for further processing.
+    `stripComments`: Removes comments from a line of code.
+    `parseIfStatement`: Parses and evaluates conditional statements.
+    `parseGotoStatement`: Parses and evaluates the target line number for goto statements.
+    `parseOperator`: Extracts operands from a statement based on an operator.
+    `deactivateActivePad`: Deactivates a specific Pad object and updates the list of active pads.
+
+The code ensures error handling by throwing exceptions when encountering invalid statements, missing tokens, or incorrect syntax in the input code. It maintains control flow by manipulating the loop index (i) and provides console outputs for certain actions.
+
+The overall design aims to interpret a simplified programming language, executing commands based on keywords while managing and manipulating Pad objects within the program.
