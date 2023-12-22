@@ -11,12 +11,15 @@ The parser consists of two parts:
 ***
 
 # Implementation
+
+    Note: For the sake of readability, scope resolutions (::) have been omitted in this documentation, the code might look slightly different.
+
 ## InputStream
-### `std::string InputStream::getFileLocation()`
+### `string getFileLocation()`
 
 **Description**
 
-The `getFileLocation` method within the `InputStream` class prompts the user to input a file name through the console (`std::cin`). It reads the user-provided file path and returns it as a `std::string`.
+The `getFileLocation` method within the `InputStream` class prompts the user to input a file name through the console (`cin`). It reads the user-provided file path and returns it as a `string`.
 
 **Parameters**
 
@@ -24,9 +27,9 @@ This method does not take any parameters.
 
 **Return value**
 
-`std::string`: Returns the file path entered by the user.
+`string`: Returns the file path entered by the user.
 
-### `void InputStream::readFile()`
+### `void readFile()`
 
 **Description**
 
@@ -43,7 +46,7 @@ This method does not return a value but performs file reading and parsing operat
 The code functionality includes:
 
 * Obtaining a file path from the user via `getFileLocation`.
-* Opening and reading the specified file using `std::ifstream`.
+* Opening and reading the specified file using `ifstream`.
 * Validating the file signature and its initial line length.
 * Extracting information from the file, such as a file signature and the number of pads.
 * Determining the number of lines in the file and storing them in an array.
@@ -55,12 +58,12 @@ The `readFile` method incorporates the following supporting functions:
 * `getFileLocation`: Retrieves the file path from the user.
 * `validateFileSignature`: Verifies the correctness of the file signature.
 
-Error handling involves throwing exceptions (`std::invalid_argument` or `std::exception`) when encountering issues such as an invalid file name, file signature, or length mismatch in the first line of the file. It ensures proper cleanup by closing the file stream and de-allocating memory for the inputArray after use.
+Error handling involves throwing exceptions (`invalid_argument` or `exception`) when encountering issues such as an invalid file name, file signature, or length mismatch in the first line of the file. It ensures proper cleanup by closing the file stream and de-allocating memory for the inputArray after use.
 
 Overall, this code section manages the reading of a file, validates its content, and delegates the interpretation of the file's content to a Parser object, ensuring proper error handling and cleanup throughout the process.
 
 ## Parser
-### `void interpret(size_t len, std::string* code)`
+### `void interpret(size_t len, string* code)`
 **Description**
 
 The interpret function within the Parser class analyzes and executes a sequence of instructions provided as an array of strings (`code`). It parses specific keywords and executes corresponding actions or controls the program flow based on the input.
@@ -94,7 +97,7 @@ The overall design aims to interpret a simplified programming language, executin
 
 `size_t len`: The length of the code array.
 
-`std::string* code`: A pointer to an array of strings representing the program instructions.
+`string* code`: A pointer to an array of strings representing the program instructions.
 
 **Return value**
 
@@ -102,7 +105,7 @@ This function does not return a value.
 
 ## Expression
 
-### `int Expression::parseExpression(std::string input)`
+### `int parseExpression(string input)`
 
 #### **Description**
 
@@ -110,20 +113,20 @@ The `parseExpression` method in the `Expression` class processes an input expres
 
 #### **Parameters**
 
-`std::string input`: The expression to be parsed and evaluated.
+`string input`: The expression to be parsed and evaluated.
 
 **Return value**
 
 `int`: Result of the evaluated expression.
 
-### `int Expression::expression(std::string input, size_t offset)`
+### `int expression(string input, size_t offset)`
 
 **Description**
 The expression method in the Expression class evaluates arithmetic expressions by handling addition and subtraction operations. It identifies operators (`+`, `-`) and parentheses to perform calculations and returns the resulting value as an `int`.
 
 **Parameters**
 
-`std::string input`: The expression to be evaluated.
+`string input`: The expression to be evaluated.
 `size_t offset`: The starting position in the expression (default: `0`).
 
 **Return value**
@@ -139,14 +142,14 @@ The expression method facilitates the following functionalities:
 
 This method is crucial for evaluating mathematical expressions and operates recursively based on operator precedence and parentheses.
 
-### `int Expression::term(std::string input, size_t offset)`
+### `int term(string input, size_t offset)`
 
 **Description**
 The term method in the `Expression` class handles multiplication and division operations within an expression. It identifies the positions of multiplication (`*`) and division (`/`) operators to perform calculations and returns the resulting value as an int.
 
 **Parameters**
 
-`std::string input`: The expression segment involving multiplication and division.
+`string input`: The expression segment involving multiplication and division.
 `size_t offset`: The starting position in the expression (default: 0).
 
 **Return value**
@@ -160,14 +163,14 @@ The term method manages the following actions:
 * Outputting intermediate results to the console for debugging purposes.
 
 This method contributes to evaluating arithmetic expressions by managing multiplication and division operations according to their precedence.
-### `int Expression::factor(std::string input, size_t offset)`
+### `int factor(string input, size_t offset)`
 
 **Description**
 The factor method in the `Expression` class handles factors within an expression, including parentheses and numerical values. It identifies and evaluates factors like expressions enclosed in parentheses or numerical values, returning the result as an `int`.
 
 **Parameters**
 
-`std::string input`: The expression segment containing factors.
+`string input`: The expression segment containing factors.
 `size_t offset`: The starting position in the expression (default: `0`).
 
 **Return value**
@@ -182,7 +185,7 @@ The factor method accomplishes the following tasks:
 
 This method plays a vital role in handling different factors within an arithmetic expression, enabling nested calculations and error handling.
 
-### `int Expression::parseNumber(std::string numberAsString, bool requiredPositive)`
+### `int parseNumber(string numberAsString, bool requiredPositive)`
 
 **Description**
 
@@ -190,7 +193,7 @@ The `parseNumber` method in the `Expression` class converts a string representat
 
 **Parameters**
 
-`std::string numberAsString`: The string representation of a number or expression.
+`string numberAsString`: The string representation of a number or expression.
 `bool requiredPositive`: Indicates if the number must be positive (default: `false`).
 
 **Return value**
@@ -205,7 +208,7 @@ The `parseNumber` method performs the following actions:
 
 This method provides versatility in parsing numerical expressions or accessing predefined values within the arithmetic context.
 
-### `int Expression::parseNumber(std::string number, bool requiredPositive, int maxValue)`
+### `int parseNumber(string number, bool requiredPositive, int maxValue)`
 
 **Description**
 
@@ -213,7 +216,7 @@ The overloaded `parseNumber` method in the Expression class parses a number or e
 
 **Parameters**
 
-`std::string number`: The string representation of a number or expression.
+`string number`: The string representation of a number or expression.
 `bool requiredPositive`: Indicates if the number must be positive (default: false).
 `int maxValue`: The maximum allowable value for the parsed number.
 
