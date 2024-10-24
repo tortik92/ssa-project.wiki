@@ -1,0 +1,14 @@
+
+![main_module](https://github.com/user-attachments/assets/47fde551-585a-4ee1-8a7e-6b9a07f27a5b)
+# Idea
+The firmware that runs on the Main Module microcontroller contains a runtime environment that interprets the commands given as input to do different things with the Pads.
+
+***
+
+# Logic
+The interpreter works as follows:
+1. The Main Module (the microcontroller the Interpreter runs on) receives an input via Bluetooth Low Energy (BLE)
+2. The Parser then analyzes the code for syntactical errors
+3. The Lexer then searches the code for keywords and builds an Abstract Syntax Tree (AST)
+4. The code gets executed, and if an error occurs, the Interpreter sends an error message to the connected App on your smartphone via BLE.
+
