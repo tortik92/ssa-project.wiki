@@ -5,8 +5,8 @@ The firmware that runs on the Main Module microcontroller contains a runtime env
 
 ***
 
-# Logic
-The interpreter works as follows:
+# How it works
+Every time a user sends a program to the Main Module, the following things will be done:
 1. The Main Module (the microcontroller the Interpreter runs on) receives an input via Bluetooth Low Energy (BLE)
 2. The Parser then analyzes the code for syntactical errors
 3. The Lexer then searches the code for keywords and builds an Abstract Syntax Tree (AST)
