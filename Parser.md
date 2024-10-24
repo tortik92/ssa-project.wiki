@@ -1,3 +1,5 @@
+
+![main_module](https://github.com/user-attachments/assets/47fde551-585a-4ee1-8a7e-6b9a07f27a5b)
 # Idea
 The parser interprets the given input to execute code on the mats. It gets the input from the server (the data holder) and loads it.
 
