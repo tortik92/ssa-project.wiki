@@ -52,7 +52,7 @@ Domain: https://www.cakelab.co.nl/
 * QS: uid= _uid_
 * Content-Type: application/json; charset=utf-8
 * Response-Body:
-  * Same as without QS but with one item in array of games and additional parameter of "preferences" with structure:
+  * Same as without QS but only one element and additional parameter of "preferences" with structure:
     * "preferences": _Contains array of preferences_
       * "preference_name": _Preference name_
       * "preference_type": _Preference type_
