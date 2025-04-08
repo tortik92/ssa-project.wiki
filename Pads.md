@@ -1,5 +1,6 @@
 # Pads
-![pad_module](https://github.com/user-attachments/assets/0ed4bdae-87fd-4c03-a42d-6cb16860c3b1)
+![Schematic_pads_2025-04-08](https://github.com/user-attachments/assets/71b6f80f-7b92-4222-b698-2f738dc266dd)
+
 
 # Idea
 The pads are the heart of our project. They are able to detect if somebody is present on the pad, and alert players with sounds emitted from the piezo buzzers.
