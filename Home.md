@@ -30,7 +30,7 @@ It awaits GET-Requests and sends JSON-Information back.
 
 * ### Website
 
-Website serves as control and monitoring panel. It is especially 
+Website serves as informational panel of the project. It is especially 
 developed to be used by people with visual disabilities or blindness.
 
 [More...](https://github.com/tortik92/ssa-project/wiki/website)
