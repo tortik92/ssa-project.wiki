@@ -16,7 +16,7 @@ and can signal to player (sound and bright light) to locate it.
 
 * ### Parser
 Parser is part of the internal software. It is used to read and 
-interpret the Game-Sequential-Code. It communicates with pads 
+interpret the [GameCode](https://github.com/tortik92/ssa-project/wiki/gamecode). It communicates with pads 
 in order to track players and help them.
 
 [More...](https://github.com/tortik92/ssa-project/wiki/parser)
