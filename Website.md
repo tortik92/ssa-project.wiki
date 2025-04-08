@@ -22,3 +22,14 @@ These pages contain detailed descriptions of the product, including specificatio
 
 ## Guides and Support:
  A section dedicated to user guides, troubleshooting, and support resources is available to assist users with any questions or issues they may have.
+
+## Product Chatbot: 
+
+### Purpose: 
+A chatbot is integrated into the website to answer questions related specifically to the product. It is designed to provide users with quick and accurate responses about the product's specifications, features, usage, and any other related information.
+
+### Functionality: 
+The chatbot uses a pre-programmed set of responses based on the most frequently asked questions and can guide users through the most important details of the product. It is capable of understanding basic queries and can handle multiple conversations simultaneously.
+
+### Limitations: 
+The chatbot only provides information related to the product and does not handle general customer service inquiries, such as shipping details or order processing. For those inquiries, users are directed to other support resources.
