@@ -25,30 +25,36 @@ If you have questions about the product, the chatbot is available to provide qui
 
 ### Schritt-für-Schritt-Anleitung: Einen KI-Chatbot mit OpenRouter erstellen
 1. Registrierung und Anmeldung bei OpenRouter
+
 •	Gehe auf die Website von OpenRouter: https://www.openrouter.ai/
 •	Melde dich an oder erstelle ein neues Konto, wenn du noch keines hast.
 
 2. Erstelle ein neues Projekt
+
 * Nach dem Login wirst du zum Dashboard weitergeleitet.
 * Klicke auf "Neues Projekt erstellen" oder eine ähnliche Schaltfläche (je nach Benutzeroberfläche kann es etwas anders benannt sein).
 * Gib dem Projekt einen Namen, der dir hilft, es später zu identifizieren.
 
 3. Wähle das KI-Modell aus
+
 * In OpenRouter hast du die Möglichkeit, verschiedene KI-Modelle zu verwenden (z.B. GPT, GPT-4, etc.).
 * Wähle das Modell aus, das du verwenden möchtest. Für die meisten Chatbots wird GPT-3 oder GPT-4 verwendet, da diese gut für Konversationen geeignet sind.
 
 4. Erstelle eine API-Verbindung 
+
 Wenn du OpenRouter über eine API verwenden möchtest, z.B. um den Bot in eine eigene Webseite oder App zu integrieren, musst du eine API-Verbindung einrichten:
 
 * Gehe zu den "API-Einstellungen" oder "Integrationen" im OpenRouter Dashboard.
 * Hole dir deinen API-Schlüssel, den du für die Verbindung mit dem Bot verwenden musst.
 
 5. Trainiere deinen Bot
+
 Falls du möchtest, dass dein Bot auf spezielle Fragen oder Themen reagiert, kannst du ihn mit Beispieldaten trainieren:
 
 * In OpenRouter gibt es oft eine Möglichkeit, benutzerdefinierte Trainingsdaten hochzuladen, mit denen der Bot trainiert werden kann.
 * Lade eine JSON- oder CSV-Datei mit Beispielsätzen und Antworten hoch, damit dein Bot auf häufig gestellte Fragen besser reagieren kann.
 
 6. Erstelle eine Benutzeroberfläche für deinen Chatbot
+
 Wenn du deinen Chatbot auf einer Webseite oder in einer App einbinden möchtest, musst du eine Benutzeroberfläche erstellen:
 * Du kannst einfache HTML- und JavaScript-Elemente verwenden, um eine Chat-Box zu erstellen.
