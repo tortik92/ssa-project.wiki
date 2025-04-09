@@ -61,6 +61,15 @@ const nullVal = null;
 const hello = "world!";
 ```
 
+## Arrays
+`Array`s are containers for sequentially stored data of the same type, which are called elements. In the example seen below, the `array` `arr` has three elements, which can be accessed by their index: `arr[0]`, `arr[1]` and `arr[2]`. `Array`s are declared by a `[` and `]`. The end of a element value is marked by a `,` except the last element. 
+
+```js
+const arr = ["Hello", " ", "World", "!"];
+
+arr[1] = ", ";
+```
+
 ## Objects
 `Object`s are containers for data values, which are called properties. In the example seen below, the `object` `obj` has three properties: `x`, `y` and `z`. `Object`s are declared by a `{` and `}`. The end of a property is marked by a `,` except the last property. 
 
@@ -94,13 +103,13 @@ To check if a condition is met, an `if` clause is needed. If this condition eval
 
 ```js
 if (CONDITION) {
-  [STATEMENTS]
+  [STATEMENTS IF CONDITION TRUE]
 }
 
 if (CONDITION) {
-  [STATEMENTS]
+  [STATEMENTS IF CONDITION TRUE]
 } else {
-  [STATEMENTS]
+  [STATEMENTS IF CONDITION FALSE]
 }
 ```
 
