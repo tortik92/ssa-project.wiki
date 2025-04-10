@@ -23,6 +23,9 @@ Need help? This section has user guides, troubleshooting tips, and other support
 ## Product Chatbot:
 If you have questions about the product, the chatbot is available to provide quick answers. It can explain features, specifications, and usage in detail. The chatbot is designed to handle multiple questions at once, giving you a fast, efficient way to get the information you need. Just keep in mind that it only covers product-related queries and won’t help with things like shipping or order questions. For those, you can find additional support resources on the site.
 
+
+
+
 # Step-by-Step Guide: Creating an AI Chatbot with OpenRouter
 
 ## 1. Register and Sign In to OpenRouter
