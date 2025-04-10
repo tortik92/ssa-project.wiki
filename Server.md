@@ -63,3 +63,12 @@ Domain: https://www.cakelab.co.nl/
       * "min_length": _minimal text length_ **Only for preferences type=text**
       * "max_length": _maximal text length_ **Only for preferences type=text**
       * "list": _Array of possible values_ **Only for preferences type=list**
+
+### **Get gamecode by uid:**
+
+* Method: GET
+* Path: ssa-server/gamecode.php  
+* QS: uid= _uid_
+* Content-Type: test/html; charset=utf-8
+* Response-Body:
+  * Gamecode as text
