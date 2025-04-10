@@ -23,39 +23,40 @@ Need help? This section has user guides, troubleshooting tips, and other support
 ## Product Chatbot:
 If you have questions about the product, the chatbot is available to provide quick answers. It can explain features, specifications, and usage in detail. The chatbot is designed to handle multiple questions at once, giving you a fast, efficient way to get the information you need. Just keep in mind that it only covers product-related queries and won’t help with things like shipping or order questions. For those, you can find additional support resources on the site.
 
-## Register and Sign In to OpenRouter
+# Step-by-Step Guide: Creating an AI Chatbot with OpenRouter
+
+## 1. Register and Sign In to OpenRouter
 Go to the OpenRouter website: https://www.openrouter.ai/
 
 Sign in or create a new account if you don’t already have one.
 
-## Create a New Project
+## 2. Create a New Project
 After logging in, you'll be directed to the dashboard.
 
 Click on "Create New Project" or a similarly labeled button (the exact wording may vary depending on the interface).
 
 Give your project a name that will help you identify it later.
 
-3. Choose the AI Model
+## 3. Choose the AI Model
 OpenRouter allows you to choose from various AI models (e.g., GPT, GPT-4, etc.).
 
 Select the model you want to use. For most chatbots, GPT-3 or GPT-4 is recommended, as these are well-suited for conversational tasks.
 
-4. Set Up an API Connection
+## 4. Set Up an API Connection
 If you want to use OpenRouter via an API—for example, to integrate the bot into your own website or app—you’ll need to set up an API connection:
 
 Go to the "API Settings" or "Integrations" section in the OpenRouter dashboard.
 
 Retrieve your API key, which you’ll need to connect to the bot programmatically.
 
-5. Train Your Bot
+## 5. Train Your Bot
 If you want your bot to respond to specific questions or topics, you can train it with example data:
 
 OpenRouter often provides a way to upload custom training data to fine-tune your bot’s responses.
 
 Upload a JSON or CSV file with sample questions and answers, so your bot can better respond to frequently asked queries.
 
-6. Create a User Interface for Your Chatbot
+## 6. Create a User Interface for Your Chatbot
 If you plan to embed your chatbot into a website or app, you’ll need to build a user interface:
 
 You can use basic HTML and JavaScript elements to create a simple chat box.
-
