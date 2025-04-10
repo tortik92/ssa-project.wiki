@@ -69,6 +69,6 @@ Domain: https://www.cakelab.co.nl/
 * Method: GET
 * Path: ssa-server/gamecode.php  
 * QS: uid= _uid_
-* Content-Type: test/html; charset=utf-8
+* Content-Type: text/html; charset=utf-8
 * Response-Body:
   * Gamecode as text
