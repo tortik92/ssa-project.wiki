@@ -1,8 +1,7 @@
 This project contains multiple sub-projects:
 
-* ### iOS-App
-iOS-App is a iPhone-Application written in Swift with XCode.
-It serves as control and monitoring panel. It is especially 
+* ### App
+Our App serves as control and monitoring panel. It is especially 
 developed to be used by people with visual disabilities or blindness.
 
 [More...](https://github.com/tortik92/ssa-project/wiki/app)
@@ -14,10 +13,10 @@ and can signal to player (sound and bright light) to locate it.
 
 [More...](https://github.com/tortik92/ssa-project/wiki/pads)
 
-* ### Parser
-Parser is part of the internal software. It is used to read and 
+* ### Interpreter
+The Interpreter is part of the internal software. It is used to read and 
 interpret the [GameCode](https://github.com/tortik92/ssa-project/wiki/gamecode). It communicates with pads 
-in order to track players and help them.
+in order to track player actions and help them.
 
 [More...](https://github.com/tortik92/ssa-project/wiki/parser)
 
